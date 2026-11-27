@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ), url("sist_spd.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 10px;
+}
+
+header h2 {
+    margin-top: 25px;
+    color: #ffd700;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 30px;
+}
+
+.department, .timings {
+    width: 45%;
+    padding: 25px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 15px;
+}
+
+.details h2 {
+    color: #ffd700;
+    margin-bottom: 20px;
+}
+
+.details p {
+    margin: 15px 0;
+}
+
+nav {
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    display: inline-block;
+    background: #ffd700;
+    color: black;
+    padding: 14px 25px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: white;
+}
+.student-box {
+    width: 50%;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 15px;
+}
+
+.student-box h2 {
+    color: #ffd700;
+    margin-bottom: 20px;
+}
+
+.student-box label {
+    display: block;
+    margin-top: 15px;
+}
+
+.student-box input,
+.student-box select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.student-box button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ffd700;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.student-box a {
+    color: #ffd700;
+    text-decoration: none;
+}
